@@ -7,21 +7,6 @@
 
 Concluir a definição dos modelos de dados (`DetailPokemonModels.swift`) e a implementação do serviço de API (`DetailAPIService.swift`) necessários para a funcionalidade da tela de detalhes do Pokémon. Esta sprint visa estabelecer a base de dados e acesso para que as próximas sprints possam focar na ViewModel e na construção da UI da tela de detalhes.
 
-## 📋 Issues Selecionadas para esta Sprint
-
-Abaixo estão as issues do GitHub selecionadas para serem trabalhadas durante esta sprint. O objetivo é concluir estas issues para alcançar a meta da sprint.
-
-* [ ] **`feat(details): Implementar Modelos de Dados para Tela de Detalhes`** - Issue `#1` *(Substitua pelo número real da sua issue no GitHub)*
-    * *Link direto:* `[Link para Issue #1]` *(Cole o link da issue aqui)*
-* [ ] **`feat(details): Implementar Serviço de API para Tela de Detalhes`** - Issue `#2` *(Substitua pelo número real da sua issue no GitHub)*
-    * *Link direto:* `[Link para Issue #2]` *(Cole o link da issue aqui)*
-
-*(Opcional: Se você decidiu incluir o início do ViewModel)*
-* [ ] *(Stretch Goal)* **`feat(details): Implementar PokemonDetailViewModel`** - Issue `#3` *(Substitua pelo número real da sua issue no GitHub)*
-    * *Link direto:* `[Link para Issue #3]` *(Cole o link da issue aqui)*
-
-**Lembre-se de marcar as checkboxes acima (ex: `- [x]`) conforme as issues são concluídas e movidas para "Done" no seu GitHub Project board.**
-
 ## 📝 Anotações de Planejamento (Sprint Planning - 26/05)
 
 *(Espaço para suas anotações da cerimônia de Sprint Planning na segunda-feira)*
